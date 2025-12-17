@@ -1,0 +1,85 @@
+.weather-card {
+  width: 100%;
+  max-width: 320px;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  background: #1A237E; /* dark blue background */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+
+  color: #fff;
+  font-weight: 600;
+}
+
+.location {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+  color: #fff;
+}
+
+.card-logo {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.today {
+  text-align: center;
+  line-height: 1.1;
+}
+
+.temp {
+  margin: 0;
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.cond {
+  margin: 4px 0 0;
+  font-size: 1rem;
+  font-weight: 600; 
+  color: #fff;
+}
+
+.forecast {
+  width: 100%;
+  display: grid;
+  gap: 6px;
+}
+
+.forecast-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 4px;
+  border: none;
+  background: transparent;
+}
+
+.day,
+.value {
+  color: #fff;
+  font-weight: 600; 
+  font-variant-numeric: tabular-nums;
+}
+
+.more-btn {
+  margin-top: 4px;
+  padding: 8px 12px;
+  border: 1px solid rgba(255,255,255,0.7);
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  font-weight: 600; 
+  cursor: pointer;
+}
+
+.more-btn:hover {
+  background: rgba(255,255,255,0.15);
+}
